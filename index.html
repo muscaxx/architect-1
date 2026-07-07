@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KARA — Öncü iç mimarlık stüdyosu. Konut, kurumsal, otel ve restoran tasarımında 12+ yıllık deneyim." />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <title>KARA — İç Mimarlık Stüdyosu</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;800&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVIGATION
+       ===================================================== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Ana Navigasyon">
+    <a href="#hero" class="nav-logo" aria-label="KARA Ana Sayfa">
+      K<span>A</span>RA
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#projeler">Projeler</a></li>
+      <li><a href="#studio">Stüdyo</a></li>
+      <li><a href="#hizmetler">Hizmetler</a></li>
+      <li><a href="#iletisim" class="nav-cta">İletişim</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-label="Mobil Navigasyon">
+    <a href="#projeler">Projeler</a>
+    <a href="#studio">Stüdyo</a>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#iletisim">İletişim</a>
+  </div>
+
+
+  <!-- =====================================================
+       HERO SECTION
+       ===================================================== -->
+  <section class="hero" id="hero" aria-label="Ana Başlık">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-noise" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-line" aria-hidden="true"></span>
+        <span class="hero-eyebrow-text">Est. 2012 — İstanbul, Türkiye</span>
+      </div>
+
+      <h1 class="hero-title" aria-label="İç Mimarlık Stüdyosu">
+        <span class="hero-title-line">
+          <span class="hero-title-inner">İÇ</span>
+        </span>
+        <span class="hero-title-line">
+          <span class="hero-title-inner">MİMARLIK</span>
+        </span>
+      </h1>
+
+      <p class="hero-subtitle">Mekânları dönüştürüyoruz.</p>
+
+      <div class="hero-bottom">
+        <div class="hero-cta-group">
+          <a href="#projeler" class="btn-primary">
+            Projeleri Gör
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#studio" class="btn-secondary">
+            Hakkımızda
+          </a>
+        </div>
+
+        <div class="hero-scroll" aria-hidden="true">
+          <span class="hero-scroll-text">Kaydır</span>
+          <span class="hero-scroll-arrow"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       MARQUEE / TICKER
+       ===================================================== -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">
+        İÇ MİMARLIK
+        <span class="marquee-dot">•</span>
+        KONUT TASARIMI
+        <span class="marquee-dot">•</span>
+        OFİS TASARIMI
+        <span class="marquee-dot">•</span>
+        OTEL &amp; RESTORAN
+        <span class="marquee-dot">•</span>
+        KONSEPT GELİŞTİRME
+        <span class="marquee-dot">•</span>
+        İÇ MİMARLIK
+        <span class="marquee-dot">•</span>
+        KONUT TASARIMI
+        <span class="marquee-dot">•</span>
+        OFİS TASARIMI
+        <span class="marquee-dot">•</span>
+        OTEL &amp; RESTORAN
+        <span class="marquee-dot">•</span>
+        KONSEPT GELİŞTİRME
+        <span class="marquee-dot">•</span>
+      </span>
+      <span class="marquee-item" aria-hidden="true">
+        İÇ MİMARLIK
+        <span class="marquee-dot">•</span>
+        KONUT TASARIMI
+        <span class="marquee-dot">•</span>
+        OFİS TASARIMI
+        <span class="marquee-dot">•</span>
+        OTEL &amp; RESTORAN
+        <span class="marquee-dot">•</span>
+        KONSEPT GELİŞTİRME
+        <span class="marquee-dot">•</span>
+        İÇ MİMARLIK
+        <span class="marquee-dot">•</span>
+        KONUT TASARIMI
+        <span class="marquee-dot">•</span>
+        OFİS TASARIMI
+        <span class="marquee-dot">•</span>
+        OTEL &amp; RESTORAN
+        <span class="marquee-dot">•</span>
+        KONSEPT GELİŞTİRME
+        <span class="marquee-dot">•</span>
+      </span>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       FEATURED PROJECT
+       ===================================================== -->
+  <section class="featured-section" aria-labelledby="featured-title">
+    <div class="featured-bg" aria-hidden="true"></div>
+    <div class="featured-deco" aria-hidden="true"></div>
+
+    <figure class="featured-art reveal-right" aria-label="Opus Residence proje görseli" aria-hidden="true">
+      <div class="featured-art-inner">
+        <span class="featured-art-label">Proje No. 001</span>
+      </div>
+    </figure>
+
+    <div class="featured-content">
+      <span class="featured-tag reveal reveal-delay-1">Öne Çıkan Proje</span>
+
+      <h2 class="featured-title reveal reveal-delay-2" id="featured-title">
+        OPUS<br><span>RESIDENCE</span>
+      </h2>
+
+      <div class="featured-meta reveal reveal-delay-3">
+        <div class="featured-meta-item">
+          <span class="featured-meta-label">Kategori</span>
+          <span class="featured-meta-value">Konut Tasarımı</span>
+        </div>
+        <div class="featured-meta-item">
+          <span class="featured-meta-label">Yıl</span>
+          <span class="featured-meta-value">2024</span>
+        </div>
+        <div class="featured-meta-item">
+          <span class="featured-meta-label">Alan</span>
+          <span class="featured-meta-value">480 m²</span>
+        </div>
+        <div class="featured-meta-item">
+          <span class="featured-meta-label">Konum</span>
+          <span class="featured-meta-value">İstanbul</span>
+        </div>
+      </div>
+
+      <p class="featured-desc reveal reveal-delay-4">
+        Boğaz kıyısında yer alan bu rezidans projesi; doğal malzemelerin sıcaklığını
+        çağdaş mimari anlayışıyla buluşturuyor. Her oda, sakinlerin yaşam ritmine
+        uyum sağlayan özel bir atmosfer taşıyor.
+      </p>
+
+      <a href="#projeler" class="btn-primary reveal reveal-delay-4">
+        Projeyi İncele
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROJECTS GRID
+       ===================================================== -->
+  <section class="projects-section" id="projeler" aria-labelledby="projects-heading">
+    <div class="section-header">
+      <div>
+        <div class="section-label reveal">
+          <span class="section-label-line" aria-hidden="true"></span>
+          <span class="section-label-text">Seçili Çalışmalar</span>
+        </div>
+        <h2 class="section-title reveal reveal-delay-1" id="projects-heading">
+          PROJELERİMİZ
+        </h2>
+      </div>
+      <a href="#iletisim" class="section-link reveal reveal-delay-2" aria-label="Tüm projeleri gör">
+        Tüm Projeler
+        <span class="section-link-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <div class="projects-grid" role="list">
+
+      <!-- Card 1: Opus Residence -->
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Opus Residence, Konut, 2024">
+        <div class="project-card-bg" aria-hidden="true"></div>
+        <div class="project-card-overlay" aria-hidden="true"></div>
+        <span class="project-card-num" aria-hidden="true">01</span>
+        <div class="project-card-info">
+          <p class="project-card-category" aria-label="Kategori: Konut">Konut</p>
+          <h3 class="project-card-name">Opus Residence</h3>
+          <span class="project-card-year">2024</span>
+        </div>
+      </article>
+
+      <!-- Card 2: Zen Office HQ -->
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Zen Office HQ, Kurumsal, 2024">
+        <div class="project-card-bg" aria-hidden="true"></div>
+        <div class="project-card-overlay" aria-hidden="true"></div>
+        <span class="project-card-num" aria-hidden="true">02</span>
+        <div class="project-card-info">
+          <p class="project-card-category" aria-label="Kategori: Kurumsal">Kurumsal</p>
+          <h3 class="project-card-name">Zen Office HQ</h3>
+          <span class="project-card-year">2024</span>
+        </div>
+      </article>
+
+      <!-- Card 3: Volta Restaurant (full width) -->
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Volta Restaurant, F&B, 2023">
+        <div class="project-card-bg" aria-hidden="true"></div>
+        <div class="project-card-overlay" aria-hidden="true"></div>
+        <span class="project-card-num" aria-hidden="true">03</span>
+        <div class="project-card-info">
+          <p class="project-card-category" aria-label="Kategori: F&B">F&amp;B</p>
+          <h3 class="project-card-name">Volta Restaurant</h3>
+          <span class="project-card-year">2023</span>
+        </div>
+      </article>
+
+      <!-- Card 4: Lumière Hotel -->
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Lumière Hotel, Otel, 2023">
+        <div class="project-card-bg" aria-hidden="true"></div>
+        <div class="project-card-overlay" aria-hidden="true"></div>
+        <span class="project-card-num" aria-hidden="true">04</span>
+        <div class="project-card-info">
+          <p class="project-card-category" aria-label="Kategori: Otel">Otel</p>
+          <h3 class="project-card-name">Lumière Hotel</h3>
+          <span class="project-card-year">2023</span>
+        </div>
+      </article>
+
+      <!-- Card 5: Noir Penthouse -->
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Noir Penthouse, Konut, 2022">
+        <div class="project-card-bg" aria-hidden="true"></div>
+        <div class="project-card-overlay" aria-hidden="true"></div>
+        <span class="project-card-num" aria-hidden="true">05</span>
+        <div class="project-card-info">
+          <p class="project-card-category" aria-label="Kategori: Konut">Konut</p>
+          <h3 class="project-card-name">Noir Penthouse</h3>
+          <span class="project-card-year">2022</span>
+        </div>
+      </article>
+
+      <!-- Card 6: Arch Gallery (full width) -->
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Arch Gallery, Kültürel, 2022">
+        <div class="project-card-bg" aria-hidden="true"></div>
+        <div class="project-card-overlay" aria-hidden="true"></div>
+        <span class="project-card-num" aria-hidden="true">06</span>
+        <div class="project-card-info">
+          <p class="project-card-category" aria-label="Kategori: Kültürel">Kültürel</p>
+          <h3 class="project-card-name">Arch Gallery</h3>
+          <span class="project-card-year">2022</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       STUDIO / ABOUT
+       ===================================================== -->
+  <section class="studio-section" id="studio" aria-labelledby="studio-heading">
+
+    <div class="studio-left">
+      <span class="studio-number reveal-left" aria-hidden="true">12+</span>
+      <p class="studio-number-label reveal-left reveal-delay-1">Yıllık Deneyim</p>
+      <blockquote class="studio-quote reveal-left reveal-delay-2">
+        "Her mekân bir hikaye anlatır."
+      </blockquote>
+    </div>
+
+    <div class="studio-right">
+      <div class="section-label reveal">
+        <span class="section-label-line" aria-hidden="true"></span>
+        <span class="section-label-text">Stüdyo Hakkında</span>
+      </div>
+      <h2 class="reveal reveal-delay-1" id="studio-heading">KARA<br>STÜDYO</h2>
+
+      <p class="reveal reveal-delay-2">
+        2012 yılında İstanbul'da kurulan KARA, iç mimarlık anlayışını yeniden
+        tanımlayan bir tasarım stüdyosudur. Konut, kurumsal, otel ve restoran
+        projelerinde işlevsellik ile estetiği bir araya getirerek yaşayan, nefes
+        alan mekânlar tasarlıyoruz.
+      </p>
+
+      <p class="reveal reveal-delay-3">
+        Her projede malzeme, ışık ve formun uyumunu ararız. Müşterilerimizin
+        vizyonunu derinlemesine anlayarak onların kimliğini yansıtan, zamansız
+        ve özgün ortamlar yaratıyoruz. Sıradan bir mekânı olağanüstü bir
+        deneyime dönüştürmek bizim tutkumuzdur.
+      </p>
+
+      <div class="studio-awards reveal reveal-delay-4">
+        <div class="studio-award-item">
+          <span class="studio-award-name">IF Design Award</span>
+          <span class="studio-award-year">2023</span>
+        </div>
+        <div class="studio-award-item">
+          <span class="studio-award-name">Wallpaper* Design</span>
+          <span class="studio-award-year">2022</span>
+        </div>
+        <div class="studio-award-item">
+          <span class="studio-award-name">Dezeen Award</span>
+          <span class="studio-award-year">2021</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       STATS SECTION
+       ===================================================== -->
+  <div class="stats-section" aria-label="İstatistikler">
+
+    <div class="stat-item">
+      <div class="stat-number">
+        <span data-count="200" aria-label="200">0</span>
+        <span class="stat-suffix" aria-hidden="true">+</span>
+      </div>
+      <span class="stat-label">Tamamlanan Proje</span>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-number">
+        <span data-count="15" aria-label="15">0</span>
+      </div>
+      <span class="stat-label">Yıl Deneyim</span>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-number">
+        <span data-count="50" aria-label="50">0</span>
+        <span class="stat-suffix" aria-hidden="true">+</span>
+      </div>
+      <span class="stat-label">Uluslararası Ödül</span>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-number">
+        <span data-count="3" aria-label="3">0</span>
+      </div>
+      <span class="stat-label">Ülkede Proje</span>
+    </div>
+
+  </div>
+
+
+  <!-- =====================================================
+       SERVICES SECTION
+       ===================================================== -->
+  <section class="services-section" id="hizmetler" aria-labelledby="services-heading">
+    <div class="section-label reveal">
+      <span class="section-label-line" aria-hidden="true"></span>
+      <span class="section-label-text">Ne Yapıyoruz</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1" id="services-heading">
+      HİZMET&shy;LERİMİZ
+    </h2>
+
+    <div class="services-grid">
+
+      <!-- Service 1: Konut -->
+      <div class="service-card reveal reveal-delay-1">
+        <span class="service-icon" aria-hidden="true">⬡</span>
+        <h3 class="service-title">Konut Tasarımı</h3>
+        <p class="service-desc">
+          Yaşam alanlarınızı kişiliğinizi yansıtan, işlevsel ve estetik mekânlara
+          dönüştürüyoruz. Villa, daire ve penthouse projelerinde uzmanız.
+        </p>
+        <ul class="service-features" aria-label="Konut Tasarımı hizmet detayları">
+          <li>Konsept &amp; Konsültasyon</li>
+          <li>3D Görselleştirme</li>
+          <li>Malzeme &amp; FF&amp;E Seçimi</li>
+          <li>Uygulama Takibi</li>
+        </ul>
+        <span class="service-card-num" aria-hidden="true">01</span>
+      </div>
+
+      <!-- Service 2: Kurumsal -->
+      <div class="service-card reveal reveal-delay-2">
+        <span class="service-icon" aria-hidden="true">◈</span>
+        <h3 class="service-title">Kurumsal Tasarım</h3>
+        <p class="service-desc">
+          Ofis ve ticari alanlarda çalışan verimliliğini artıran, kurumsal kimliği
+          pekiştiren çağdaş iç mekan çözümleri sunuyoruz.
+        </p>
+        <ul class="service-features" aria-label="Kurumsal Tasarım hizmet detayları">
+          <li>Ofis Planlama &amp; Layout</li>
+          <li>Akustik Çözümler</li>
+          <li>Kurumsal Kimlik Entegrasyonu</li>
+          <li>Sürdürülebilir Tasarım</li>
+        </ul>
+        <span class="service-card-num" aria-hidden="true">02</span>
+      </div>
+
+      <!-- Service 3: Otel & Restoran -->
+      <div class="service-card reveal reveal-delay-3">
+        <span class="service-icon" aria-hidden="true">◇</span>
+        <h3 class="service-title">Otel &amp; Restoran</h3>
+        <p class="service-desc">
+          Misafirlerin unutamayacağı deneyimler yaratan atmosferik otel ve
+          restoran mekânları tasarlıyoruz. Lüks ve sıcaklığı harmanlıyoruz.
+        </p>
+        <ul class="service-features" aria-label="Otel ve Restoran hizmet detayları">
+          <li>Deneyim Odaklı Tasarım</li>
+          <li>Işık &amp; Atmosfer Planlaması</li>
+          <li>Mutfak &amp; Servis Akışı</li>
+          <li>Branding Entegrasyonu</li>
+        </ul>
+        <span class="service-card-num" aria-hidden="true">03</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       CONTACT SECTION
+       ===================================================== -->
+  <section class="contact-section" id="iletisim" aria-labelledby="contact-heading">
+
+    <div class="contact-left">
+      <h2 class="reveal" id="contact-heading">
+        BİR<br>PROJE<br>Mİ <em>VAR?</em>
+      </h2>
+
+      <div class="contact-info reveal reveal-delay-1">
+        <div class="contact-info-item">
+          <span class="contact-info-label">E-posta</span>
+          <a href="mailto:hello@karamimarlik.com" class="contact-info-value">
+            hello@karamimarlik.com
+          </a>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-info-label">Telefon</span>
+          <a href="tel:+902121234567" class="contact-info-value">
+            +90 212 123 45 67
+          </a>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-info-label">Adres</span>
+          <span class="contact-info-value" style="cursor:default;">
+            Bebek, İstanbul — Türkiye
+          </span>
+        </div>
+      </div>
+
+      <div class="contact-socials reveal reveal-delay-2" aria-label="Sosyal Medya">
+        <a href="#" class="contact-social-link" aria-label="Instagram">
+          <span aria-hidden="true">◉</span>
+        </a>
+        <a href="#" class="contact-social-link" aria-label="LinkedIn">
+          <span aria-hidden="true">◈</span>
+        </a>
+        <a href="#" class="contact-social-link" aria-label="Pinterest">
+          <span aria-hidden="true">⬡</span>
+        </a>
+        <a href="#" class="contact-social-link" aria-label="Behance">
+          <span aria-hidden="true">◇</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-right reveal reveal-delay-2">
+      <form class="contact-form" id="contactForm" novalidate aria-label="İletişim Formu">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Ad Soyad</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Adınız Soyadınız"
+              autocomplete="name"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">E-posta</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="ornek@email.com"
+              autocomplete="email"
+              required
+              aria-required="true"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Konu</label>
+          <input
+            type="text"
+            id="subject"
+            name="subject"
+            placeholder="Projenizin konusu"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Mesaj</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Projenizden ve hayallerinizden bahsedin..."
+            required
+            aria-required="true"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">
+          Mesaj Gönder
+          <span class="btn-submit-arrow" aria-hidden="true">→</span>
+        </button>
+
+      </form>
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo" aria-label="KARA Ana Sayfa">
+          K<span>A</span>RA
+        </a>
+        <p>
+          İstanbul merkezli, ödüllü iç mimarlık stüdyosu.
+          Mekânları sanat eseri gibi tasarlıyoruz.
+        </p>
+        <div class="footer-socials" aria-label="Sosyal Medya Bağlantıları">
+          <a href="#" class="footer-social-link" aria-label="Instagram">◉</a>
+          <a href="#" class="footer-social-link" aria-label="LinkedIn">◈</a>
+          <a href="#" class="footer-social-link" aria-label="Pinterest">⬡</a>
+          <a href="#" class="footer-social-link" aria-label="Behance">◇</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigasyon</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#projeler">Projeler</a></li>
+          <li><a href="#studio">Stüdyo</a></li>
+          <li><a href="#hizmetler">Hizmetler</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hizmetler</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#hizmetler">Konut Tasarımı</a></li>
+          <li><a href="#hizmetler">Kurumsal Tasarım</a></li>
+          <li><a href="#hizmetler">Otel &amp; Restoran</a></li>
+          <li><a href="#hizmetler">Konsept Geliştirme</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ofisler</h4>
+        <address class="footer-address">
+          <strong>İstanbul</strong>
+          Bebek Mah. Cevdetpaşa Cad.<br />
+          No: 42, Beşiktaş<br />
+          34342 İstanbul, Türkiye
+        </address>
+        <br />
+        <address class="footer-address">
+          <strong>Dubai</strong>
+          Business Bay, Dubai<br />
+          United Arab Emirates
+        </address>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copyright">
+        &copy; 2024 KARA İç Mimarlık. Tüm hakları saklıdır.
+      </p>
+      <nav class="footer-legal" aria-label="Yasal Bağlantılar">
+        <a href="#">Gizlilik Politikası</a>
+        <a href="#">Kullanım Koşulları</a>
+        <a href="#">Çerez Politikası</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
